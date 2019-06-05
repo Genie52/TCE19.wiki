@@ -22,7 +22,7 @@ Lesson 01 - Flask App Server
 
 test
 
-```
+```html
 <form method="POST">
     {{form.hidden_tag()}}
     <table style="width:300px;border: 1px solid black;" align="middle">
