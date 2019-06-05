@@ -4,7 +4,7 @@
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/2019-06-05%2020_10_44-Window.png)
 
-#02 - Drop directory to Atom 
+#02 - Drop **_01-Flask-Basics_** directory to Atom 
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/2019-06-05%2020_16_14-Window.png)
 
