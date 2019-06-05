@@ -12,7 +12,7 @@ Lesson 01 - Flask App Server
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/2019-06-05%2020_17_48-Window.png)
 
-#04 - Open 01-Flask-Basic-Start.py
+#04 - Open [01-Flask-Basic-Start.py](https://github.com/Genie52/TCE19/blob/master/01%20-%20Flask%20Basics/01-Flask-Basic-Start.py) in Atom
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/2019-06-05%2020_47_03-Window.png)
 
