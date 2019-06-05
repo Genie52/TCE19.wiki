@@ -26,7 +26,7 @@ Example:
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/2019-06-05%2022_08_01-Window.png)
 
-If you miss something or can't copy or write the code file with *-Finish.py at the end is the full code version. So in this case would be 01-Flask-Basic-Finish.py
+If you miss something or can't copy or write the code file with *-Finish.py at the end is the full code version. So in this case would be [01-Flask-Basic-Start.py](https://github.com/Genie52/TCE19/blob/master/01%20-%20Flask%20Basics/01-Flask-Basic-Finish.py)
 
 
 test
