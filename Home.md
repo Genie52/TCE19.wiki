@@ -8,7 +8,14 @@ Lesson 01 - Flask App Server
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/2019-06-05%2020_16_14-Window.png)
 
-#03 - 
+#03 - This will open the folder as Atom project (like this):
+
+https://github.com/Genie52/TCE19/blob/master/images-git/2019-06-05%2020_17_48-Window.png
+
+
+
+
+
 
 
 
