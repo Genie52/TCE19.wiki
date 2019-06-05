@@ -12,6 +12,10 @@ Lesson 01 - Flask App Server
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/2019-06-05%2020_17_48-Window.png)
 
+#04 - Open 01-Flask-Basic-Start.py
+
+![](https://github.com/Genie52/TCE19/blob/master/images-git/2019-06-05%2020_47_03-Window.png)
+
 
 
 
