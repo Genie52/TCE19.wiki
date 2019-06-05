@@ -18,9 +18,7 @@ Lesson 01 - Flask App Server
 
 #05 - Copy/Paste the following code
 
-`def index():
-
-return '<h1>Hello Tabloids from TCE 19 Berlin!</h1>' #this is actual HTML code!`
+`def index(): return '<h1>Hello Tabloids from TCE 19 Berlin!</h1>' #this is actual HTML code!`
 
 
 
