@@ -20,7 +20,7 @@ Lesson 01 - Flask App Server
 
 `def index():
 
-    return '<h1>Hello Tabloids from TCE 19 Berlin!</h1>' #this is actual HTML code!`
+return '<h1>Hello Tabloids from TCE 19 Berlin!</h1>' #this is actual HTML code!`
 
 
 
