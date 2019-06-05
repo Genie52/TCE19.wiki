@@ -1,4 +1,4 @@
-Lesson 01 - Flask App Server
+Exercise 01 - Flask App Server
 
 #01 - Start Atom
 
