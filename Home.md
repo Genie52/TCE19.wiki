@@ -20,6 +20,23 @@ Lesson 01 - Flask App Server
 
 `def index(): return '<h1>Hello Tabloids from TCE 19 Berlin!</h1>' #this is actual HTML code!`
 
+test
+
+`  <form method="POST">
+                  {{form.hidden_tag()}}
+                  <table style="width:300px;border: 1px solid black;" align="middle">
+                    <tr>
+                      <td>{{form.username.label}}{{form.username()}}</td><td></td>
+                    </tr>
+                    <tr>
+                      <td>{{form.password.label}} {{form.password()}}</td><td></td>
+                    </tr>
+                    <tr>
+                      <td align="middle">{{form.submitForm()}}</td>
+                    </tr>
+                  </table>
+                </form>`
+
 
 
 
