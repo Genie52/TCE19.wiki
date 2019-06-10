@@ -17,9 +17,6 @@ Links:
 #03 - This will open the folder as Atom project (like this):
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/2019-06-05%2020_17_48-Window.png)
-lalal
-<img src="https://github.com/Genie52/TCE19/blob/master/images-git/2019-06-05%2020_17_48-Window.png" width="100" height="100">
-lalal2
 
 #04 - Open [01-Flask-Basic-Start.py](https://github.com/Genie52/TCE19/blob/master/01%20-%20Flask%20Basics/01-Flask-Basic-Start.py) in Atom
 
