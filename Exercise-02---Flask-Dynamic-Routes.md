@@ -7,7 +7,10 @@ Modern web applications use meaningful URLs to help users. Users are more likely
 Use the route() decorator to bind a function to a URL.
 
 ````python
-@app.route('/tableauinfo') #this is the URL path we gonna use to access this page! eg. http://localhost:5000/tableauinfo
+#this is the URL path we gonna use to access this page! 
+# eg. http://localhost:5000/tableauinfo
+
+@app.route('/tableauinfo') 
 def tableauinfo():
     return '<h1>Tableau is the Best!</h1>'
 ````
