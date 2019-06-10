@@ -41,4 +41,15 @@ def participant(name):
     return '<h1>Hello {}, welcome to TCE 19!<h1>'.format(name)
 ````
 
+Now its the time to edit our START file. Open [02-Flask-DynamicRoutes-Start.py](https://github.com/Genie52/TCE19/blob/master/01%20-%20Flask%20Basics/02-Flask-DynamicRoutes-Start.py) in Atom and look at the code - you can see we are missing par that will give us routing with variable _<name>_.
+
+Copy/paste or write the following code to the appropriate placeholder:
+````python
+@app.route('/participant/<name>')
+def participant(name):
+    return '<h1>Hello {}, welcome to TCE 19!<h1>'.format(name)
+````
+
+
+
 
