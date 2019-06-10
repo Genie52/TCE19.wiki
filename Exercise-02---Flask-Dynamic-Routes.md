@@ -6,6 +6,7 @@ Modern web applications use meaningful URLs to help users. Users are more likely
 
 Use the route() decorator to bind a function to a URL.
 
+Example:
 ````python
 #this is the URL path we gonna use to access this page! 
 # eg. http://localhost:5000/tableauinfo
@@ -14,3 +15,16 @@ Use the route() decorator to bind a function to a URL.
 def tableauinfo():
     return '<h1>Tableau is the Best!</h1>'
 ````
+**Variable Rules**
+
+You can add variable sections to a URL by marking sections with _<variable_name>_. Your function then receives the _<variable_name>_ as a keyword argument.
+
+Example:
+````python
+# this is a dynamic URL that expects a parameter - eg. http://localhost:5000/participant/Sophie
+@app.route('/participant/<name>')
+def participant(name):
+    return '<h1>Hello {}, welcome to TCE 19!<h1>'.format(name)
+````
+
+
