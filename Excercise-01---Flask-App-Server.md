@@ -25,7 +25,7 @@ Links:
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/04%20-%20Open%20File%20-%20Finish.png)
 
-In this fist case you will see that FINISH file has a placeholder with the guide where to paste the code AND the code already pasted. 
+In the example above you can see that FINISH file has a placeholder with the guide where to paste the code AND in this case the code is already there. 
 
 ```python
 #------- PASTE CODE HERE!! <<< START >>> ------------------
@@ -34,7 +34,7 @@ def index():
 #------- PASTE CODE HERE!! <<< END >>> ------------------
 ```
 
-in the START file there is a space for you to write/paste the code
+when you open the START file you will find the space for you to write/paste the code
 ```python
 #------- PASTE CODE HERE!! <<< START >>> ------------------
 
