@@ -1,5 +1,19 @@
 In this exercise we are focusing on routing and variable rules.
 
+To see Routing and Variables in action first start [02-Flask-DynamicRoutes-Finish.py](https://github.com/Genie52/TCE19/blob/master/01%20-%20Flask%20Basics/02-Flask-DynamicRoutes-Finish.py) from 01 - Flask Basics directory.
+
+````
+python 02-Flask-DynamicRoutes-Finish.py
+````
+Then check what we can see hosted in our Flask web server with the following URLs:
+
+http://localhost:5000/
+http://localhost:5000/tableauinfo
+http://localhost:5000/participant/Sophie
+
+![](https://github.com/Genie52/TCE19/blob/master/images-git/01%20-%20urls.gif)
+
+
 **Routing**
 
 Modern web applications use meaningful URLs to help users. Users are more likely to like a page and come back if the page uses a meaningful URL they can remember and use to directly visit a page.
