@@ -6,7 +6,7 @@ Links:
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/flask-python.png)
 
-### **Exercise 01 - Flask App Server**
+### **Exercise 01 -  Flask Web Server Basics**
 
 With this exercise we want to show how easily is to build your own Flask web server and show the fist web page (created in python - not using any HTML file yet!)
 
