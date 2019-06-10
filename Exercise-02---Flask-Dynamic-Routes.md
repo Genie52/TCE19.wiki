@@ -21,7 +21,8 @@ You can add variable sections to a URL by marking sections with _<variable_name>
 
 Example:
 ````python
-# this is a dynamic URL that expects a parameter - eg. http://localhost:5000/participant/Sophie
+# this is a dynamic URL that expects a parameter
+# eg. http://localhost:5000/participant/Sophie
 @app.route('/participant/<name>')
 def participant(name):
     return '<h1>Hello {}, welcome to TCE 19!<h1>'.format(name)
