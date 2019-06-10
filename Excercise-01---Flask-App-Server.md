@@ -79,26 +79,7 @@ That means we just have a living, working, amazing web server running on **http:
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/08%20-%20web.png)
 
-
-
-test
-
-```html
-<form method="POST">
-    {{form.hidden_tag()}}
-    <table style="width:300px;border: 1px solid black;" align="middle">
-        <tr>
-            <td>{{form.username.label}}{{form.username()}}</td><td></td>
-        </tr>
-        <tr>
-            <td>{{form.password.label}} {{form.password()}}</td><td></td>
-        </tr>
-        <tr>
-            <td align="middle">{{form.submitForm()}}</td>
-        </tr>
-    </table>
-  </form>
-```
+When done you can press **CRTL + C** to quit the Flask server. 
 
 
 
