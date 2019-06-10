@@ -23,9 +23,9 @@ Links:
 * FINISH ones is the code we want to have at the end of the exercise - also we can always start that code first so we can also see what will be the end result for a user. 
 * START ones is the template code that we want to expand with the additional snippets of code - this is where you learn the most important aspects for the current exercise. 
 
-In this fist case you will see that FINISH file has a placeholder with the guide where to paste the code AND the code already pasted. 
-
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/04%20-%20Open%20File%20-%20Finish.png)
+
+In this fist case you will see that FINISH file has a placeholder with the guide where to paste the code AND the code already pasted. 
 
 ```python
 #------- PASTE CODE HERE!! <<< START >>> ------------------
