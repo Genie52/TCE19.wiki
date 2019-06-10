@@ -4,6 +4,8 @@ Links:
 [Flask Homepage](http://flask.pocoo.org/) | [Flask on Wikipedia](https://en.wikipedia.org/wiki/Flask_%28web_framework%29)
  | [Web Dev with Python(Flask) and JS - from Harvard Uni - Videos](https://www.youtube.com/playlist?list=PLhQjrBD2T382hIW-IsOVuXP1uMzEvmcE5)
 
+![](https://github.com/Genie52/TCE19/blob/master/images-git/flask-python.png)
+
 ### **Exercise 01 - Flask App Server**
 
 With this exercise we want to show how easily is to build your own Flask web server and show the fist web page (created in python - not using any HTML file yet!)
@@ -79,7 +81,9 @@ That means we just have a living, working, amazing web server running on **http:
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/08%20-%20web.png)
 
-When done you can press **CRTL + C** to quit the Flask server. 
+When done you can press **CRTL + C** in CMD window with Flask running to quit the Flask server. 
+
+![](https://github.com/Genie52/TCE19/blob/master/images-git/06%20-cmd%20-%20quit.png)
 
 
 
