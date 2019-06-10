@@ -25,6 +25,8 @@ Links:
 
 In this fist case you will see that FINISH file has a placeholder with the guide where to paste the code AND the code already pasted. 
 
+![](https://github.com/Genie52/TCE19/blob/master/images-git/04%20-%20Open%20File%20-%20Finish.png)
+
 ```python
 #------- PASTE CODE HERE!! <<< START >>> ------------------
 def index():
@@ -41,7 +43,7 @@ in the START file there is a space for you to write/paste the code
 ```
 
 
-![](https://github.com/Genie52/TCE19/blob/master/images-git/04%20-%20Open%20File%20-%20Finish.png)
+
 
 #05 - Copy/Paste the following code in the designated area
 
