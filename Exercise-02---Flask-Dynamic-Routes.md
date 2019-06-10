@@ -1,6 +1,6 @@
 In this exercise we are focusing on routing and variable rules.
 
-To see Routing and Variables in action first start [02-Flask-DynamicRoutes-Finish.py](https://github.com/Genie52/TCE19/blob/master/01%20-%20Flask%20Basics/02-Flask-DynamicRoutes-Finish.py) from 01 - Flask Basics directory. As you saw in previous exercise this will start Flask Web Server with some nice surprises!
+To see Routing and Variables in action first review and start [02-Flask-DynamicRoutes-Finish.py](https://github.com/Genie52/TCE19/blob/master/01%20-%20Flask%20Basics/02-Flask-DynamicRoutes-Finish.py) from 01 - Flask Basics directory. As you saw in previous exercise this will start Flask Web Server with some nice surprises!
 
 ````
 python 02-Flask-DynamicRoutes-Finish.py
@@ -49,6 +49,16 @@ Copy/paste or write the following code to the appropriate placeholder:
 def participant(name):
     return '<h1>Hello {}, welcome to TCE 19!<h1>'.format(name)
 ````
+Example (after this I believe you got the idea how its going to work in all the exercises):
+
+![](https://github.com/Genie52/TCE19/blob/master/images-git/09%20-%20copy-paste.png)
+
+Save the file and run it!
+Then check what we can see hosted in our Flask web server with the following URLs:
+
+* http://localhost:5000/
+* http://localhost:5000/tableauinfo
+* http://localhost:5000/participant/Nadal -> change the name after to anything you like!
 
 
 
