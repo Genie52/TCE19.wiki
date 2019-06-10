@@ -60,6 +60,22 @@ Example:
 
 If for some reason you are not able to make your code work properly - do not worry. As said in the beginning you can always open the file with FINISH at the end for the given exercise and you will have a working file. In this case it would be [01-Flask-Basic-Finish.py](https://github.com/Genie52/TCE19/blob/master/01%20-%20Flask%20Basics/01-Flask-Basic-Finish.py)
 
+#07 - Once you have copy/paste the code and saved it, you have now a ready file to start - 01-Flask-Basic-Start.py (it's no longer empty!). To do that you must be in the folder where the file is saved and run it with the command:
+
+```
+python 01-Flask-Basics-Start.py
+```
+Example:
+
+![](https://github.com/Genie52/TCE19/blob/master/images-git/06%20-cmd.png)
+
+and if everything goes well the result is:
+
+![](https://github.com/Genie52/TCE19/blob/master/images-git/07%20-%20result.png)
+
+That means we just have a living, working, amazing web server running on **http://127.0.0.1:5000/** or **http://localhost:5000/**
+
+
 
 test
 
