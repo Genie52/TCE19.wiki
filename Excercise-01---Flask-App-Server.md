@@ -75,6 +75,8 @@ and if everything goes well the result is:
 
 That means we just have a living, working, amazing web server running on **http://127.0.0.1:5000/** or **http://localhost:5000/**
 
+![](https://github.com/Genie52/TCE19/blob/master/images-git/08%20-%20web.png)
+
 
 
 test
