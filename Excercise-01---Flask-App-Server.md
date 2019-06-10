@@ -42,6 +42,9 @@ in the START file there is a space for you to write/paste the code
 #------- PASTE CODE HERE!! <<< END >>> ------------------
 ```
 
+#05 - Open [01-Flask-Basic-Start.py](https://github.com/Genie52/TCE19/blob/master/01%20-%20Flask%20Basics/01-Flask-Basic-Start.py) in Atom to see where you need to write/paste the code
+
+![](https://github.com/Genie52/TCE19/blob/master/images-git/04%20-%20Open%20File%20-%20START.png)
 
 
 
