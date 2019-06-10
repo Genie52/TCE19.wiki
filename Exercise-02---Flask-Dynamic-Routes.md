@@ -13,6 +13,8 @@ Then check what we can see hosted in our Flask web server with the following URL
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/01%20-%20urls.gif)
 
+When you are finished do not forget to **CTRL + C** on your currently running Flask Web Server. 
+
 **Routing**
 
 Modern web applications use meaningful URLs to help users. Users are more likely to like a page and come back if the page uses a meaningful URL they can remember and use to directly visit a page.
