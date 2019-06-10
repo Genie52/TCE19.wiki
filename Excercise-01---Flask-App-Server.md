@@ -16,11 +16,14 @@ Links:
 
 #03 - This will open the folder as Atom project (like this):
 
-![](https://github.com/Genie52/TCE19/blob/master/images-git/2019-06-05%2020_17_48-Window.png)
+![](https://github.com/Genie52/TCE19/blob/master/images-git/03%20-%20Projects%20in%20Atom.png)
 
-#04 - Open [01-Flask-Basic-Start.py](https://github.com/Genie52/TCE19/blob/master/01%20-%20Flask%20Basics/01-Flask-Basic-Start.py) in Atom
+#04 - Open [01-Flask-Basic-Finish.py](https://github.com/Genie52/TCE19/blob/master/01%20-%20Flask%20Basics/01-Flask-Basic-Finish.py) in Atom. You will notice that all files have **FINISH** or **START** at the end. 
 
-![](https://github.com/Genie52/TCE19/blob/master/images-git/2019-06-05%2020_47_03-Window.png)
+* FINISH ones is the code we want to have at the end of the exercise - also we can always start that code first so we can also see what will be the end result for a user. 
+* START ones is the template code that we want to expand with the additional snippets of code - this is where you learn the most important aspects for the current exercise. 
+
+![](https://github.com/Genie52/TCE19/blob/master/images-git/04%20-%20Open%20File%20-%20Finish.png)
 
 #05 - Copy/Paste the following code in the designated area
 
