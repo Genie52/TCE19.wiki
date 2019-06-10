@@ -48,7 +48,7 @@ when you open the START file you will find the space for you to write/paste the 
 
 
 
-#05 - Copy/Paste the following code in the designated area
+#06 - Copy/Paste the following code in the designated area
 
 ```python
 def index():
