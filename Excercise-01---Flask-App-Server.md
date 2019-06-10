@@ -6,7 +6,7 @@ Links:
 
 ### **Exercise 01 - Flask App Server**
 
-With this exerciser we want to show how easily is to build your own Flask web server and show the fist web page (created in python - no html file yet!)
+With this exercise we want to show how easily is to build your own Flask web server and show the fist web page (created in python - not using any HTML file yet!)
 
 #01 - Start Atom
 
