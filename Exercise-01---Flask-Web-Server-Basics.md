@@ -52,7 +52,7 @@ when you open the START file you will find the space for you to write/paste the 
 
 
 
-#06 - Copy/Paste the following code in the designated area of 01-Flask-Basic-Start.py file
+#06 - Write (preferred way to make this stick with you) or copy/paste the following code in the designated area of 01-Flask-Basic-Start.py file
 
 ```python
 def index():
