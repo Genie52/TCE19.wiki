@@ -77,4 +77,35 @@ if __name__ == '__main__':
 app.run()
 ````
 
+#04 - As you have probably noticed in Python code above, we are using two Flask HTML Template files:
+
+[01-Tableau-NamePass.html](https://github.com/Genie52/TCE19/blob/master/01%20-%20Flask%20Basics/templates/01-Tableau-NamePass.html)
+
+````html
+<html>
+  <head>
+     <title>Tableau Hands-On - TCE 19!</title>
+  </head>
+  <body>
+      <!-- 'name_html' is a variable that we carried over from python file!-->
+    <h1>Hello how are you {{ name_html }}!<h1>
+    <p>p.s. We love Berlin!</p>
+  </body>
+</html>
+````
+and [02-Tableau-Fun.html](https://github.com/Genie52/TCE19/blob/master/01%20-%20Flask%20Basics/templates/02-Tableau-Fun.html)
+
+````html
+<html>
+  <head>
+     <title>Tableau Hands-On - TCE 19!</title>
+  </head>
+  <body>
+    <!-- 'more_fun_html' is a variable that we carried over from python file!-->
+    <h1>Do you know where is the fun? It is at {{more_fun_html}}!<h1>
+    <p>p.s. We love Berlin even more!!</p>
+  </body>
+</html>
+````
+
 
