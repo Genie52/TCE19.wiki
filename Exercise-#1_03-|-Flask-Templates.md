@@ -138,6 +138,21 @@ def fun():
     where_is_the_fun = "Data Night Out!"
     return render_template('02-Tableau-Fun.html',more_fun_html=where_is_the_fun)
 ````
+.. don't forget to save the file!
+
+#05 - run the file in command line:
+
+``
+python 03-Flask-Templates-Start.py
+``
+an check if everything is working as expected with the following URLs:
+
+* http://localhost:5000/
+* http://localhost:5000/whereisthefun
+* http://localhost:5000/participant/Darius -> change the name after to anything you like!
+
+
+
 
 
 
