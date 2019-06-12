@@ -145,7 +145,8 @@ def fun():
 ``
 python 03-Flask-Templates-Start.py
 ``
-an check if everything is working as expected with the following URLs:
+
+and check if everything is working as expected with the following URLs:
 
 * http://localhost:5000/
 * http://localhost:5000/whereisthefun
