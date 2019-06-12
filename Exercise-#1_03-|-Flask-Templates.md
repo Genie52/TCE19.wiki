@@ -27,7 +27,7 @@ And to add a bit more visual representation:
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/11%20-%20templates%20result.png)
 
 ***
-#01 - Start the exercise by running the code from command line:
+#01 - Start the exercise by running the code from command line (you should still be in **01 - Flask Basics** folder):
 
 ``
 python 03-Flask-Templates-Finish.py
@@ -107,5 +107,39 @@ and [02-Tableau-Fun.html](https://github.com/Genie52/TCE19/blob/master/01%20-%20
   </body>
 </html>
 ````
+#05 - stop the current Flask server with CTRL + C and open [03-Flask-Templates-Start.py](https://github.com/Genie52/TCE19/blob/master/01%20-%20Flask%20Basics/03-Flask-Templates-Start.py) file in Atom:
+
+````python
+from flask import Flask, render_template
+app = Flask(__name__)
+
+@app.route('/')
+def index():
+    return '<h1>Hello Tabloids from TCE 19 Berlin! Welcome to 03 - Templates excercise!</h1>' #this is actual HTML code!
+
+
+@app.route('/participant/<name>')
+def participant(name):
+    return render_template('01-Tableau-NamePass.html',name_html=name)
+
+#------- PASTE CODE HERE!! <<< START >>> ------------------
+
+#------- PASTE CODE HERE!! <<< END >>> ------------------
+
+if __name__ == '__main__':
+app.run()
+````
+
+and write the following code (or copy/paste) to designated place:
+
+````python
+@app.route('/whereisthefun') #this is a dynamic URL that expects a parameter
+def fun():
+    where_is_the_fun = "Data Night Out!"
+    return render_template('02-Tableau-Fun.html',more_fun_html=where_is_the_fun)
+````
+
+
+
 
 
