@@ -20,5 +20,10 @@ Example template HTML file (in our case: [01-Tableau-NamePass.html](https://gith
 
 And to add a bit more visual representation:
 
-![](https://github.com/Genie52/TCE19/blob/master/images-git/10 - templates.png)
+![](https://github.com/Genie52/TCE19/blob/master/images-git/10%20-%20templates.png)
+
+.. and the result:
+
+![](https://github.com/Genie52/TCE19/blob/master/images-git/11%20-%20templates%20result.png)
+
 
