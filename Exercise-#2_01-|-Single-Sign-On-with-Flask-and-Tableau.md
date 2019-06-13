@@ -25,7 +25,7 @@ Now this is really not a good user experience! What we want is a seamless transi
 
 **Now lets build this kind of SSO experience with Trusted authentication!**
 
-#01 - First lets see this in action. Make sure if you have already running Flask server you stop it with CTRL + C. In command line go to folder **02 - SSO** ans start 02-SSO-Finish.py file like this:
+**#01** - First lets see this in action. Make sure if you have already running Flask server you stop it with CTRL + C. In command line go to folder **02 - SSO** ans start 02-SSO-Finish.py file like this:
 
 ``
 python 01-SSO-Finish.py
@@ -49,9 +49,34 @@ Then click on the link for the amazing SSO experience!
 
 Stop the Flask server with CRTL + C and lets see the code!
 
-#02 - You are going to edit two files - main python file and one of the HTML files. Layout of the files is as follows:
+**#02** - You are going to edit two files - main python file and one of the HTML files. Layout of the files is as follows (I have remove FINISH and START from the names for more clarity):
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/16%20-%20sso%20-%20layout.png)
+
+Open and review [01-SSO-Finish.py](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/01-SSO-Finish.py) in Atom (or open this link to code in another tab). You will find comments in code that will help you understand it better. 
+
+**#03** - Now open [01-SSO-Start.py](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/01-SSO-Start.py) in Atom and you will write or copy/paste the following code:
+
+under
+
+````python
+# -------------------- 01-PASTE START - FORM variable placeholders -----------------------
+````
+
+write or copy/paste the part of the code that manages the creation of the form that we use for Username and Passowrd from the backed (python) side:
+
+````python
+class UserForm(FlaskForm):   
+    username = StringField("Username:")
+    password = StringField("Password:")
+    submitForm = SubmitField("Login!")
+````
+
+
+
+
+
+
 
 
 
