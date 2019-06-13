@@ -43,7 +43,9 @@ After you have seen how inconvenient that experience was - go back to [http://lo
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/14%20-%20sso%20-%20log%20in.png)
 
+Then click on the link for the amazing SSO experience!
 
+![](https://github.com/Genie52/TCE19/blob/master/images-git/15%20-%20sso%20-%20front%20page%20-%20ticket.png)
 
 
 
