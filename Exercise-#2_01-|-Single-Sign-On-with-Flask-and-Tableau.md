@@ -49,6 +49,10 @@ Then click on the link for the amazing SSO experience!
 
 Stop the Flask server with CRTL + C and lets see the code!
 
+#02 - You are going to edit two files - main python file and one of the HTML files. Layout of the files is as follows:
+
+![](https://github.com/Genie52/TCE19/blob/master/images-git/16%20-%20sso%20-%20layout.png)
+
 
 
 
