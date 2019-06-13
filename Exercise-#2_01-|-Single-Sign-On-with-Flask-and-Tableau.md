@@ -55,9 +55,10 @@ Stop the Flask server with CRTL + C and lets see the code!
 
 Open and review [01-SSO-Finish.py](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/01-SSO-Finish.py) in Atom (or open this link to code in another tab). You will find comments in code that will help you understand it better. 
 
-**#03** - Now open [01-SSO-Start.py](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/01-SSO-Start.py) in Atom and you will write or copy/paste the following code:
+**#03** - Now open [01-SSO-Start.py](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/01-SSO-Start.py) in Atom and we will add code in three places:
 
-under
+
+First edit - under:
 
 ````python
 # --------- 01-PASTE START - FORM variable placeholders ------------
@@ -71,6 +72,25 @@ class UserForm(FlaskForm):
     password = StringField("Password:")
     submitForm = SubmitField("Login!")
 ````
+
+Second edit - under:
+
+````python
+# --------- 02-PASTE START - FORM data management ------------
+````
+
+write or copy/paste the code that will read the **username** field in the HTML form and send that username to Tableau server as a parameter in **http://localhost/trusted** URL. This will return us (hopefully) a valid trusted ticket. Just a tip - python is very sensitive on indention, so make sure this code is properly positioned (check finished file [01-SSO-Finish.py](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/01-SSO-Finish.py) if you get lost..:) ) 
+
+````
+   if form.validate_on_submit():        
+        username = form.username.data
+        form.username.data = ''
+        global tableau_ticket_return
+        tableau_ticket_return = requests.post("http://localhost/trusted?username=" + username)
+````
+
+
+
 
 
 
