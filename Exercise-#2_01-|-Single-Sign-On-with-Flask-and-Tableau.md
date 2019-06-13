@@ -89,6 +89,14 @@ write or copy/paste the code that will read the **username** field in the HTML f
         tableau_ticket_return = requests.post("http://localhost/trusted?username=" + username)
 ````
 
+Third edit - under:
+
+````python
+# --------- 03-PASTE START - passing the USERNAME and TICKET to another HTML page ------------
+````
+
+
+
 
 
 
