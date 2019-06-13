@@ -31,5 +31,7 @@ Now this is really not a good user experience! What we want is a seamless transi
 python 01-SSO-Finish.py
 ``
 
+![](https://github.com/Genie52/TCE19/blob/master/images-git/12%20-%20start%20SSO.png)
+
 
 
