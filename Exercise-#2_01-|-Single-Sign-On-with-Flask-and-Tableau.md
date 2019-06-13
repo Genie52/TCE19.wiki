@@ -63,7 +63,7 @@ under
 # --------- 01-PASTE START - FORM variable placeholders ------------
 ````
 
-write or copy/paste the part of the code that manages the creation of the form that we use for Username and Passowrd from the backed (python) side:
+write or copy/paste the part of the code that defines the form fields and labels we are going to pass from python file to [index-tableau-Finish.html](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/templates/index-tableau-Finish.html) file:
 
 ````python
 class UserForm(FlaskForm):   
