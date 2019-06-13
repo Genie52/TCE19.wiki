@@ -33,7 +33,7 @@ python 01-SSO-Finish.py
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/12%20-%20start%20SSO.png)
 
-open [http://localhost.com:5000](http://localhost.com:5000) and then when portal opens click on the bottom link so we fist experience how it would work without the SSO. 
+open [http://localhost:5000](http://localhost:5000) and then when portal opens click on the bottom link so we fist experience how it would work without the SSO. 
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/13%20-%20sso%20-%20front.png)
 
