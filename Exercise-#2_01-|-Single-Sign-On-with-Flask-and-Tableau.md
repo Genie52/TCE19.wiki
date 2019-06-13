@@ -19,5 +19,7 @@ So what happens if you embedd Tableau vizz inside your portal and do not use SSO
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/02%20-%20sso.gif)
 
+Now this is really not a good user experience! What we want is a seamless transition - when a user logs in to a portal, opening a new page with Tableau visualization should be seamless. 
+
 
 
