@@ -63,7 +63,7 @@ under
 # --------- 01-PASTE START - FORM variable placeholders ------------
 ````
 
-write or copy/paste the part of the code that defines the form fields and labels we are going to pass from python file to [index-tableau-Finish.html](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/templates/index-tableau-Finish.html) file:
+write or copy/paste the part of the code that defines the form fields and labels we are going to pass from python file to [index-tableau-Start.html](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/templates/index-tableau-Start.html) file:
 
 ````python
 class UserForm(FlaskForm):   
