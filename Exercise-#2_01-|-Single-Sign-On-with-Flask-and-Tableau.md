@@ -79,15 +79,17 @@ Second edit - under:
 # --------- 02-PASTE START - FORM data management ------------
 ````
 
-write or copy/paste the code that will read the **username** field in the HTML form and send that username to Tableau server as a parameter in **http://localhost/trusted** URL. This will return us (hopefully) a valid trusted ticket. Just a tip - python is very sensitive on indention, so make sure this code is properly positioned (check finished file [01-SSO-Finish.py](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/01-SSO-Finish.py) if you get lost..:) ) 
+write or copy/paste the code that will read the **username** field in the HTML form and send that username to Tableau server as a parameter in **http://localhost/trusted** URL. This will return us (hopefully) a valid trusted ticket. Cautionary tip - python is very sensitive on indention, so make sure this code is properly positioned (check finished file [01-SSO-Finish.py](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/01-SSO-Finish.py) if you are not sure..) 
 
-````
+````python
    if form.validate_on_submit():        
         username = form.username.data
         form.username.data = ''
         global tableau_ticket_return
         tableau_ticket_return = requests.post("http://localhost/trusted?username=" + username)
 ````
+
+
 
 
 
