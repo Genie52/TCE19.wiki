@@ -23,5 +23,13 @@ Now this is really not a good user experience! What we want is a seamless transi
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/03%20-%20sso.gif)
 
+**Now lets build this kind of SSO experience with Trusted authentication!**
+
+#01 - First lets see this in action. Make sure if you have already running Flask server you stop it with CTRL + C. In command line go to folder **02 - SSO** ans start 02-SSO-Finish.py file like this:
+
+``
+python 01-SSO-Finish.py
+``
+
 
 
