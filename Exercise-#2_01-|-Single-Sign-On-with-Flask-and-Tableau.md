@@ -47,5 +47,9 @@ Then click on the link for the amazing SSO experience!
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/15%20-%20sso%20-%20front%20page%20-%20ticket.png)
 
+Stop the Flask server with CRTL + C and lets see the code!
+
+
+
 
 
