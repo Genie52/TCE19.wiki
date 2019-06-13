@@ -37,7 +37,7 @@ open [http://localhost:5000](http://localhost:5000) and then when portal opens c
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/13%20-%20sso%20-%20front.png)
 
-When asked by Tableau - log in as **User01 **(password: User01).
+When asked by Tableau - log in as **User01** (password: User01).
 
 After you have seen how inconvenient that experience was - go back to [http://localhost:5000](http://localhost:5000) and log-in on the front page as **User01 **(hint - portal password can be anything its not actual proper security 😉 😉 )
 
