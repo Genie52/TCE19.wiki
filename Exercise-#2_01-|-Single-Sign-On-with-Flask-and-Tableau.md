@@ -92,7 +92,7 @@ write or copy/paste the code that will read the **username** field in the HTML f
 Third edit - under:
 
 ````python
-# --------- 03-PASTE START - passing the USERNAME and TICKET to another HTML page ------------
+# ----- 03-PASTE START - passing the USERNAME and TICKET to another HTML page -----
 ````
 
 
