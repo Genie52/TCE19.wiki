@@ -95,7 +95,7 @@ Third edit - under:
 # ----- 03-PASTE START - passing the USERNAME and TICKET to another HTML page -----
 ````
 
-write or copy/paste the following:
+write or copy/paste the code that sends tableau ticket and username as variables to loginTableauPage.html where we use this info to load the Tableau visualization in a seamless SSO manner. 
 
 ````python
 @app.route('/loginTableauPage')
