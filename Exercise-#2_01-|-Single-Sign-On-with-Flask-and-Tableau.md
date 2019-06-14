@@ -180,6 +180,7 @@ Don't forget to save the file and start [01-SSO-Start.py](https://github.com/Gen
 ``
 python 01-SSO-Start.py
 ``
+
 Open browser and go to [http://localhost:5000](http://localhost:5000), enter username and the password then login and see if your SSO experience works well!
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/15%20-%20sso%20-%20front%20page%20-%20ticket.png)
