@@ -133,6 +133,17 @@ class UserForm(FlaskForm):
     username = StringField("Username:")
     password = StringField("Password:")
     submitForm = SubmitField("Login!")
+    
+    # below are just pieces of code to make a point...
+    if form.validate_on_submit():
+    # get the username from the form! 
+        username = form.username.data
+        tableau_ticket_return = requests.post("http://localhost/trusted?username=" + username)
+
+# send the ticket to html page that will show Tableau viz!
+@app.route('/loginTableauPage')
+def loginTableauPage():
+return render_template('loginTableauPage.html', tableau_ticket = tableau_ticket_return.text, username = username)
 ````
 A little bit more of visual clarification how it all ties in can be found in the picture below - (same applies for password field and submit button!):
 
