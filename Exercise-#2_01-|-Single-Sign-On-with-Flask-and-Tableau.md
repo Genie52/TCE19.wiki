@@ -95,6 +95,14 @@ Third edit - under:
 # ----- 03-PASTE START - passing the USERNAME and TICKET to another HTML page -----
 ````
 
+write or copy/paste the following:
+
+````python
+@app.route('/loginTableauPage')
+def loginTableauPage():
+return render_template('loginTableauPage.html', tableau_ticket = tableau_ticket_return.text, username = username)
+````
+
 
 
 
