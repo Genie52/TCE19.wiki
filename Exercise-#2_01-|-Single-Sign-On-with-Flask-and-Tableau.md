@@ -175,6 +175,16 @@ write or copy/paste the following code (I trust you now know what is this code d
 </form>
 ````
 
+Don't forget to save the file and start [01-SSO-Start.py](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/01-SSO-Start.py) from CMD:
+
+``
+python 01-SSO-Start.py
+``
+Open browser and go to [http://localhost:5000](http://localhost:5000), enter username and the password then login and see if your SSO experience works well!
+
+
+
+
 
 
 
