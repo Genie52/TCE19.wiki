@@ -149,7 +149,31 @@ A little bit more of visual clarification how it all ties in can be found in the
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/17%20-%20sso%20-%20form.png)
 
-When we fill out the form and press the submit button - username and password information will be passed to python file and we can use it 
+When we fill out the form and press the submit button - username and password information will be passed to python file and we can use it to obtain trusted ticket from Tableau Server. 
+
+Finally lets edit the HTML code! - open [index-tableau-Start.html](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/templates/index-tableau-Start.html) from **templates** folder (/02-SS0/templates/) in your Atom editor and below:
+
+````html
+<!-- PASTE CODE - START HERE!!! -->
+````
+write or copy/paste the following code:
+
+````html
+<form method="POST">
+ {{form.hidden_tag()}}
+ <table style="width:300px;border: 1px solid black;" align="middle">
+   <tr>
+    <td>{{form.username.label}}</td><td>{{form.username()}}</td>
+   </tr>
+   <tr>
+     <td>{{form.password.label}}</td><td>{{form.password()}}</td>
+   </tr>
+   <tr>
+     <td align="middle">{{form.submitForm()}}</td>
+   </tr>
+ </table>
+</form>
+````
 
 
 
