@@ -103,7 +103,26 @@ def loginTableauPage():
 return render_template('loginTableauPage.html', tableau_ticket = tableau_ticket_return.text, username = username)
 ````
 
-So now we should have complete python edited start file - same as our finish file - [01-SSO-Finish.py](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/01-SSO-Finish.py).
+So now we should have complete python edited start file - it should look same as our finish file - [01-SSO-Finish.py](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/01-SSO-Finish.py).
+
+#04 - Now we need to edit start HTML file where we use a form to input username and password. But first lets revied the finished file - open file [index-tableau-Finish.html](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/templates/index-tableau-Finish.html) from **templates** folder (/02-SS0/templates/) in your Atom and review it. Form code is of particular interest to us:
+
+````html
+<form method="POST">
+    {{form.hidden_tag()}}
+    <table style="width:300px;border: 1px solid black;" align="middle">
+     <tr>
+       <td>{{form.username.label}}{{form.username()}}</td><td></td>
+     </tr>
+     <tr>
+       <td>{{form.password.label}} {{form.password()}}</td><td></td>
+     </tr>
+     <tr>
+       <td align="middle">{{form.submitForm()}}</td>
+     </tr>
+    </table>
+</form>
+````
 
 
 
