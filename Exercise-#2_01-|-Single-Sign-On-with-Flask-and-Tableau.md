@@ -123,6 +123,20 @@ So now we should have complete python edited start file - it should look same as
     </table>
 </form>
 ````
+This code above ties to the form code in [01-SSO-Finish.py](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/01-SSO-Finish.py):
+
+````python
+class UserForm(FlaskForm):
+    # Below are the form fields we want to be able to capture and send to Tableau server.
+    # These are used as form attributes in .html file
+    # in the quotes is the text user will see when using the form
+    username = StringField("Username:")
+    password = StringField("Password:")
+    submitForm = SubmitField("Login!")
+````
+
+![]([01-SSO-Finish.py](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/01-SSO-Finish.py))
+
 
 
 
