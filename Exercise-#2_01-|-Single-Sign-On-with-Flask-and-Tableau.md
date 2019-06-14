@@ -123,7 +123,7 @@ So now we should have complete python edited start file - it should look same as
     </table>
 </form>
 ````
-This code above ties to the form code in [01-SSO-Finish.py](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/01-SSO-Finish.py):
+This code above ties to the form code in [01-SSO-Finish.py](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/01-SSO-Finish.py) found below:
 
 ````python
 class UserForm(FlaskForm):
@@ -134,8 +134,9 @@ class UserForm(FlaskForm):
     password = StringField("Password:")
     submitForm = SubmitField("Login!")
 ````
+A little bit more of visual clarification how it all ties in can be found in the picture below:
 
-![]([01-SSO-Finish.py](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/01-SSO-Finish.py))
+![](https://github.com/Genie52/TCE19/blob/master/images-git/17%20-%20sso%20-%20form.png)
 
 
 
