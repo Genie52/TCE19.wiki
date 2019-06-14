@@ -55,6 +55,10 @@ Stop the Flask server with CRTL + C and lets see the code!
 
 Open and review [01-SSO-Finish.py](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/01-SSO-Finish.py) in Atom (or open this link to code in another tab). You will find comments in code that will help you understand it better. 
 
+File open in Atom editor:
+
+![](https://github.com/Genie52/TCE19/blob/master/images-git/12a%20-SSO%20-%20Atom.png)
+
 **#03** - Now open [01-SSO-Start.py](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/01-SSO-Start.py) in Atom and we will add code in three places:
 
 
