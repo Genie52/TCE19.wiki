@@ -156,7 +156,7 @@ Finally lets edit the HTML code! - open [index-tableau-Start.html](https://githu
 ````html
 <!-- PASTE CODE - START HERE!!! -->
 ````
-write or copy/paste the following code:
+write or copy/paste the following code (I trust you now know what is this code doing :-) ):
 
 ````html
 <form method="POST">
