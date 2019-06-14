@@ -103,6 +103,8 @@ def loginTableauPage():
 return render_template('loginTableauPage.html', tableau_ticket = tableau_ticket_return.text, username = username)
 ````
 
+So now we should have complete python edited start file - same as our finish file - [01-SSO-Finish.py](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/01-SSO-Finish.py).
+
 
 
 
