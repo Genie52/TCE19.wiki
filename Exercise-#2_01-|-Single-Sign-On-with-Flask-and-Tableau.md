@@ -134,7 +134,7 @@ class UserForm(FlaskForm):
     password = StringField("Password:")
     submitForm = SubmitField("Login!")
     
-    # below are just pieces of code to make a point...
+    # below are just bites of code to make a point...
     if form.validate_on_submit():
     # get the username from the form! 
         username = form.username.data
