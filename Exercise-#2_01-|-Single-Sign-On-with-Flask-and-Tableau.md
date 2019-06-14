@@ -105,7 +105,7 @@ return render_template('loginTableauPage.html', tableau_ticket = tableau_ticket_
 
 So now we should have complete python edited start file - it should look same as our finish file - [01-SSO-Finish.py](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/01-SSO-Finish.py).
 
-#04 - Now we need to edit start HTML file where we use a form to input username and password. But first lets revied the finished file - open file [index-tableau-Finish.html](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/templates/index-tableau-Finish.html) from **templates** folder (/02-SS0/templates/) in your Atom and review it. Form code is of particular interest to us:
+**#04** - Now we need to edit start HTML file where we use a form to input username and password. But first lets review the finished file - open file [index-tableau-Finish.html](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/templates/index-tableau-Finish.html) from **templates** folder (/02-SS0/templates/) in your Atom editor and review it. Form code is of particular interest to us:
 
 ````html
 <form method="POST">
@@ -123,7 +123,7 @@ So now we should have complete python edited start file - it should look same as
     </table>
 </form>
 ````
-This code above ties to the form code in [01-SSO-Finish.py](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/01-SSO-Finish.py) found below:
+This code above ties to the form definition in [01-SSO-Finish.py](https://github.com/Genie52/TCE19/blob/master/02%20-%20SSO/01-SSO-Finish.py) found below:
 
 ````python
 class UserForm(FlaskForm):
@@ -134,9 +134,11 @@ class UserForm(FlaskForm):
     password = StringField("Password:")
     submitForm = SubmitField("Login!")
 ````
-A little bit more of visual clarification how it all ties in can be found in the picture below:
+A little bit more of visual clarification how it all ties in can be found in the picture below - (same applies for password field and submit button!):
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/17%20-%20sso%20-%20form.png)
+
+When we fill out the form and press the submit button - username and password information will be passed to python file and we can use it 
 
 
 
