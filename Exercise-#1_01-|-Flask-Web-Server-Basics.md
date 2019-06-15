@@ -15,7 +15,7 @@ With this exercise we want to show how easily is to build your own Flask web ser
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/2019-06-05%2020_10_44-Window.png)
 
-#02 - Drop **_01-Flask-Basics_** directory to Atom 
+#02 - Drop **_Labs TCE19_** directory in Atom 
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/01%20-%20open%20in%20atom.png)
 
@@ -23,7 +23,7 @@ With this exercise we want to show how easily is to build your own Flask web ser
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/03%20-%20Projects%20in%20Atom.png)
 
-#04 - Open [01-Flask-Basic-Finish.py](https://github.com/Genie52/TCE19/blob/master/01%20-%20Flask%20Basics/01-Flask-Basic-Finish.py) in Atom. You will notice that all files have **FINISH** or **START** at the end. 
+#04 - Open [01-Flask-Basic-Finish.py](https://github.com/Genie52/TCE19/blob/master/01%20-%20Flask%20Basics/01-Flask-Basic-Finish.py) from _**01 - Flask Basics**_ directory in Atom. You will notice that all files have **FINISH** or **START** at the end. 
 
 * FINISH ones is the code we want to have at the end of the exercise - also we can always start that code first so we can also see what will be the end result for a user. 
 * START ones is the template code that we want to expand with the additional snippets of code - this is where you learn the most important aspects for the current exercise. 
