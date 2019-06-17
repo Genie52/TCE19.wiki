@@ -11,7 +11,7 @@ Here are some of the things that you can do with the JavaScript API:
 * Respond to events in visualizations.
 * Export visualizations to an image or PDF file.
 
-First thing we need to do is to reference where is Tableau JavaScript library we will use - you can find it on the server uder /javascripts/api/ path:
+First thing we need to do is to reference where is Tableau JavaScript library we will use - you can find it on the server uder **/javascripts/api/** path:
 
 ````html
 <script type="text/javascript" src="http://localhost/javascripts/api/tableau-2.min.js"></script>
