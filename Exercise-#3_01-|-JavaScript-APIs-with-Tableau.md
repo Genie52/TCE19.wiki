@@ -11,12 +11,13 @@ Here are some of the things that you can do with the JavaScript API:
 * Respond to events in visualizations.
 * Export visualizations to an image or PDF file.
 
+First thing we need to do is to reference where is Tableau JavaScript library we will use - you can find it on the server uder /javascripts/api/ path:
+
 ````html
 <script type="text/javascript" src="http://localhost/javascripts/api/tableau-2.min.js"></script>
 ````
 
-test
-In previous exercise you have have managed to receive from Tableau Sevrer trusted ticket that looked something like '**sVeuxoYFS8qcBEu9f1GpFA==:QHABgnFq4tcFWN1sTkP-0pdA**'. That is the secret sauce why Tableau visualisations are now loading without asking you for username and password. We will use this ticket when calling Tableau Vizz on a server like this:
+In previous exercise you have have managed to receive from Tableau Server trusted ticket that looked something like '**sVeuxoYFS8qcBEu9f1GpFA==:QHABgnFq4tcFWN1sTkP-0pdA**'. That is the secret sauce why Tableau visualisations are now loading without asking you for username and password. We will use this ticket when calling Tableau Vizz on a server like this:
 
 `url = "http://localhost/trusted/{{tableau_ticket}}/views/Regional/College"
 `
@@ -26,16 +27,19 @@ as you already know _**tableau_ticket**_ variable came from our python code and 
 `url = "http://localhost/trusted/sVeuxoYFS8qcBEu9f1GpFA==:QHABgnFq4tcFWN1sTkP-0pdA/views/Regional/College"
 `
 
-sVeuxoYFS8qcBEu9f1GpFA==:QHABgnFq4tcFWN1sTkP-0pdA
+As the next step we will define JavaScript function that will load the Tableau Visualisation from the Tableau Server:
 
 ````html
 <script type="text/javascript">
 function initViz()
 {
    var containerDiv = document.getElementById("vizContainer"),
-
+   
+   //url to Tableau Visualisation on the server - in this case we are loading College viz
    url = "http://localhost/trusted/{{tableau_ticket}}/views/Regional/College",
 
+   // below we specify some of the options available - in this case just with and height of the viz
+   // there is much more options we can manage here if we want...
    options =
    {
       height: "700px",
