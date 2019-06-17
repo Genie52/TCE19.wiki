@@ -22,6 +22,8 @@ Notice:
 `url = "http://localhost/trusted/{{tableau_ticket}}/views/Regional/College"
 `
 
+this _**tableau_ticket**_ variable came from our python code and in HTM its inside curly brackets - {{ }} so we can reference it.
+
 ````html
 <script type="text/javascript">
 function initViz()
