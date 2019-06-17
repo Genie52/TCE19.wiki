@@ -24,6 +24,8 @@ Notice:
 
 this _**tableau_ticket**_ variable came from our python code and in HTM its inside curly brackets - {{ }} so we can reference it.
 
+sVeuxoYFS8qcBEu9f1GpFA==:QHABgnFq4tcFWN1sTkP-0pdA
+
 ````html
 <script type="text/javascript">
 function initViz()
