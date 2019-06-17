@@ -3,7 +3,7 @@ Flask is a micro web framework written in Python. It is classified as a microfra
 Useful Links for more information:
 
 [Flask Homepage](http://flask.pocoo.org/) | [Flask on Wikipedia](https://en.wikipedia.org/wiki/Flask_%28web_framework%29)
- | [Web Dev with Python(Flask) and JS - from Harvard Uni - Videos](https://www.youtube.com/playlist?list=PLhQjrBD2T382hIW-IsOVuXP1uMzEvmcE5)
+ | [Web Dev with Python(Flask) and JS - from Harvard Uni - Videos](https://www.youtube.com/playlist?list=PLhQjrBD2T382hIW-IsOVuXP1uMzEvmcE5) | [Flask on Tutorialspoint](https://www.tutorialspoint.com/flask/index.htm)
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/flask-python.png)
 
