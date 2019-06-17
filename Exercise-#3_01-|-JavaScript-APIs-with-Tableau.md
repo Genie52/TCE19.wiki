@@ -38,7 +38,7 @@ function initViz()
    //url to Tableau Visualisation on the server - in this case we are loading College viz
    url = "http://localhost/trusted/{{tableau_ticket}}/views/Regional/College",
 
-   // below we specify some of the options available - in this case just with and height of the viz
+   // below we specify some of the options available - in this case just width and height
    // there is much more options we can manage here if we want...
    options =
    {
