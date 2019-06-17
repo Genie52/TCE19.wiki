@@ -1,1 +1,1 @@
-test
+Welcome to exercise 3! Here we are going to focus on JavaScript and embedding the Tableau Viz inside the HTML page. 
