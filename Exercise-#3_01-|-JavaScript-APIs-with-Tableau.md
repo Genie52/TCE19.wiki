@@ -11,3 +11,42 @@ Here are some of the things that you can do with the JavaScript API:
 * Respond to events in visualizations.
 * Export visualizations to an image or PDF file.
 
+````html
+<script type="text/javascript" src="http://localhost/javascripts/api/tableau-2.min.js"></script>
+````
+
+test
+
+Notice:
+
+`url = "http://localhost/trusted/{{tableau_ticket}}/views/Regional/College"
+`
+
+````html
+    <script type="text/javascript">
+        function initViz()
+        {
+            var containerDiv = document.getElementById("vizContainer"),
+
+                url = "http://localhost/trusted/{{tableau_ticket}}/views/Regional/College",
+
+                options =
+                {
+                    height: "700px",
+                    width: "800px"
+                }
+
+            // Create a viz object and embed it in the container div.
+            viz = new tableau.Viz(containerDiv, url, options); 
+        }
+</script>
+````
+
+test
+
+````html
+<body onload="initViz();">
+   <div id="vizContainer"></div>
+</body>
+````
+
