@@ -24,20 +24,20 @@ Notice:
 
 ````html
 <script type="text/javascript">
-   function initViz()
+function initViz()
+{
+   var containerDiv = document.getElementById("vizContainer"),
+
+   url = "http://localhost/trusted/{{tableau_ticket}}/views/Regional/College",
+
+   options =
    {
-       var containerDiv = document.getElementById("vizContainer"),
+      height: "700px",
+      width: "800px"
+   }
 
-       url = "http://localhost/trusted/{{tableau_ticket}}/views/Regional/College",
-
-          options =
-          {
-             height: "700px",
-             width: "800px"
-          }
-
-          // Create a viz object and embed it in the container div.
-          viz = new tableau.Viz(containerDiv, url, options); 
+   // Create a viz object and embed it in the container div.
+   viz = new tableau.Viz(containerDiv, url, options); 
 }
 </script>
 ````
