@@ -16,13 +16,15 @@ Here are some of the things that you can do with the JavaScript API:
 ````
 
 test
-
-Notice:
+In previous exercise you have have managed to receive from Tableau Sevrer trusted ticket that looked something like '**sVeuxoYFS8qcBEu9f1GpFA==:QHABgnFq4tcFWN1sTkP-0pdA**'. That is the secret sauce why Tableau visualisations are now loading without asking you for username and password. We will use this ticket when calling Tableau Vizz on a server like this:
 
 `url = "http://localhost/trusted/{{tableau_ticket}}/views/Regional/College"
 `
 
-this _**tableau_ticket**_ variable came from our python code and in HTM its inside curly brackets - {{ }} so we can reference it.
+as you already know _**tableau_ticket**_ variable came from our python code and it is inside curly brackets - {{ }} so we can reference it. That means when HTML page loads this link above will look like this:
+
+`url = "http://localhost/trusted/sVeuxoYFS8qcBEu9f1GpFA==:QHABgnFq4tcFWN1sTkP-0pdA/views/Regional/College"
+`
 
 sVeuxoYFS8qcBEu9f1GpFA==:QHABgnFq4tcFWN1sTkP-0pdA
 
