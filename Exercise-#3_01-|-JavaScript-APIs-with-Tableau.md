@@ -59,4 +59,8 @@ and then we need to make sure to call that **initViz()** function when HTML page
    <div id="vizContainer"></div>
 </body>
 ````
+Alright that was super quick intro to JavaScript APIs - now lets start playing with the code! As before lets first review the current finished and working example. Go to CMD, folder **03 - JavaScript** and start **01-JavaScript.py** :
+
+`python 01-JavaScript.py`
+
 
