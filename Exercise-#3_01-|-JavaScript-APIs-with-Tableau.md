@@ -112,6 +112,12 @@ So when you have copy/pasted code under #1,#2 and #3 the result should be as fol
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/Screenshot%202019-06-18%20at%2020.29.02.png)
 
+Amazing stuff!! :) Now that you know the flow here are the rest of the steps:
+
+a) copy/paste #4, #5, #6 and check for results (don't forget the restarting and starting of flask web server)
+b) now to finish copy/paste 7a and 7b and check for the result!
+
+
 
 
 
