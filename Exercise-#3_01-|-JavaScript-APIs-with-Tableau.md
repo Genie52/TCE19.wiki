@@ -97,6 +97,12 @@ Then open again [localhost:5000](http://localhost:5000), login as User01 and you
 
 And this is our canvas for beautiful art of embedding! 🌹 
 
+There is a lot of code we need to cover here so I have prepared a nice file - [copy paste code.tx](https://github.com/Genie52/TCE19/blob/master/03%20-%20JavaScript/copy%20paste%20code.tx) - that has all the code you need and it is clearly marked by sequence numbers like #1, #2, #3, etc that you will follow. Open that file in Atom, including [loginTableauPage-Start.html](https://github.com/Genie52/TCE19/blob/master/03%20-%20JavaScript/templates/loginTableauPage-Start.html) from **templates** folder so you can start copy/pasting!
+
+ 
+
+
+
 
 
 
