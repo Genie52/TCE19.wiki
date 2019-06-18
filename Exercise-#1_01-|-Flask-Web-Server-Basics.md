@@ -78,9 +78,13 @@ and if everything goes well the result is:
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/07%20-%20result.png)
 
-That means we just have a living, working, amazing web server running on **http://127.0.0.1:5000/** or **http://localhost:5000/**
+That means we just have a living, working, amazing web server running on **http://127.0.0.1:5000/** or **http://localhost:5000/** 
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/08%20-%20web.png)
+
+And all of that with just 7 LINES OF CODE!!
+
+![](https://github.com/Genie52/TCE19/blob/master/images-git/suprised%20pikachu.png)
 
 When done you can press **CRTL + C** in CMD window with Flask running to quit the Flask server. 
 
