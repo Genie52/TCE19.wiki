@@ -99,6 +99,13 @@ And this is our canvas for beautiful art of embedding! 🌹
 
 There is a lot of code we need to cover here so I have prepared a nice file - [copy paste code.tx](https://github.com/Genie52/TCE19/blob/master/03%20-%20JavaScript/copy%20paste%20code.tx) - that has all the code you need and it is clearly marked by sequence numbers like #1, #2, #3, etc that you will follow. Open that file in Atom, including [loginTableauPage-Start.html](https://github.com/Genie52/TCE19/blob/master/03%20-%20JavaScript/templates/loginTableauPage-Start.html) from **templates** folder so you can start copy/pasting!
 
+Example below:
+
+![](https://github.com/Genie52/TCE19/blob/master/images-git/Screenshot%202019-06-18%20at%2019.42.57.png)
+
+lalal
+
+
  
 
 
