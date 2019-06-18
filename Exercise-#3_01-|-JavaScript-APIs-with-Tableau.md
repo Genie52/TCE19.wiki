@@ -105,6 +105,8 @@ Example below (on the left is loginTableauPage-Start.html and on the right copy 
 
 Copy/paste first three elements (so under #1, #2, #3) to HTML file. Stop the Flack server (CRTL + C in CMD window) and start it again. As you can see you will need to do that every time you change the file and you want to see changes applied on your Flask server. There are much better ways to do this in real life but for now we are happy with this :)
 
+Example flow of editing files and reloading:
+![](https://github.com/Genie52/TCE19/blob/master/images-git/Screenshot%202019-06-18%20at%2020.23.19.png)
 
 
  
