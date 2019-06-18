@@ -115,7 +115,14 @@ So when you have copy/pasted code under #1,#2 and #3 the result should be as fol
 Amazing stuff!! :) Now that you know the flow here are the rest of the steps:
 
 a) copy/paste #4, #5, #6 and check for results (don't forget the restarting and starting of flask web server)
+
 b) now to finish copy/paste 7a and 7b and check for the result!
+
+c) thats it! - you have breathtaking embedded tableau web page!
+
+![](https://github.com/Genie52/TCE19/blob/master/images-git/minions%20happy.gif)
+
+
 
 
 
