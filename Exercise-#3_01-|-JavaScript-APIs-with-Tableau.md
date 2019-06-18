@@ -52,7 +52,7 @@ function initViz()
 </script>
 ````
 
-and then we need to make sure to call that **initViz()** function when HTML page loads. Also with the **<div id="some_name_to_reference">** (and in this case is **id="vizContainer"** we decide where we want our dasboard/viz to show.
+and then we need to make sure to call that **initViz()** function when HTML page loads. Also with the **\<div id="some_name_to_reference">** (and in this case is **id="vizContainer"** we decide where we want our dasboard/viz to show.
 
 ````html
 <body onload="initViz();">
