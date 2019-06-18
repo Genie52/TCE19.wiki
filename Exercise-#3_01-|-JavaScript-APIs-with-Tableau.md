@@ -66,8 +66,7 @@ Alright that was super quick intro to JavaScript APIs - now lets start playing w
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/18%20-%20javascript%2001.png)
 Open [localhost:5000](http://localhost:5000) link in browser, login as User01 (any password) and try those filters and selections.
 
-https://github.com/Genie52/TCE19/blob/master/images-git/19%20-%20Javascript%2002.png
-test
+![](https://github.com/Genie52/TCE19/blob/master/images-git/19%20-%20Javascript%2002.png)
 
 
 
