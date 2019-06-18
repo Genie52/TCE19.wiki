@@ -108,6 +108,12 @@ Copy/paste first three elements (so under #1, #2, #3) to HTML file. Stop the Fla
 Example flow of editing files and reloading:
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/Screenshot%202019-06-18%20at%2020.23.19.png)
 
+So when you have copy/pasted code under #1,#2 and #3 the result should be as follows (notice only embedded viz and no filters or buttons):
+
+![](https://github.com/Genie52/TCE19/blob/master/images-git/Screenshot%202019-06-18%20at%2020.29.02.png)
+
+
+
 
  
 
