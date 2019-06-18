@@ -87,6 +87,21 @@ def loginTableauPage():
     # return render_template('loginTableauPage-Finish.html', tableau_ticket = tableau_ticket_return.text, username = username)
     return render_template('loginTableauPage-Start.html', tableau_ticket = tableau_ticket_return.text, username = username)
 ````
+Don't forget to save the file! Then go back to CMD , press CTRL + C to stop the Flask server and start it again!
+
+`python 01-JavaScript.py`  (of course you knew that already right? :-) )
+
+Then open again [localhost:5000](http://localhost:5000), login as User01 and you should see nice big empty space:
+
+![](https://github.com/Genie52/TCE19/blob/master/images-git/20%20-%20Javascript%2003.png)
+
+And this is our canvas for beautiful art of embedding! 🌹 
+
+
+
+
+
+
 
 
 
