@@ -79,7 +79,7 @@ def loginTableauPage():
     # return render_template('loginTableauPage-Start.html', tableau_ticket = tableau_ticket_return.text, username = username)
 ````
 
-as you can see one line is commented with #, change that comment - we want to comment first one that refers to file loginTableauPage-Finish.html, we want to load and use loginTableauPage-Start.html because this is our starter file we will now edit - so you will do this:
+as you can see one line is commented with #, change that comment - we want to comment first one that refers to file **loginTableauPage-Finish.html** and we want to load **loginTableauPage-Start.html** because this is our starter file we will now edit - so you will do this:
 
 ````python
 @app.route('/loginTableauPage')
