@@ -63,4 +63,8 @@ Alright that was super quick intro to JavaScript APIs - now lets start playing w
 
 `python 01-JavaScript.py`
 
+https://github.com/Genie52/TCE19/blob/master/images-git/18%20-%20javascript%2001.png
+
+
+
 
