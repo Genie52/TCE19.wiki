@@ -68,6 +68,26 @@ Open [localhost:5000](http://localhost:5000) link in browser, login as User01 (a
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/19%20-%20Javascript%2002.png)
 
+Now let's build this!
+
+Open [01-JavaScript.py](https://github.com/Genie52/TCE19/blob/master/03%20-%20JavaScript/01-JavaScript.py) in Atom and find the following lines of code:
+
+````python
+@app.route('/loginTableauPage')
+def loginTableauPage():
+    return render_template('loginTableauPage-Finish.html', tableau_ticket = tableau_ticket_return.text, username = username)
+    # return render_template('loginTableauPage-Start.html', tableau_ticket = tableau_ticket_return.text, username = username)
+````
+
+as you can see one line is commented with #, change that comment - we want to comment first one that refers to file loginTableauPage-Finish.html, we want to load and use loginTableauPage-Start.html because this is our starter file we will now edit - so you will do this:
+
+````python
+@app.route('/loginTableauPage')
+def loginTableauPage():
+    # return render_template('loginTableauPage-Finish.html', tableau_ticket = tableau_ticket_return.text, username = username)
+    return render_template('loginTableauPage-Start.html', tableau_ticket = tableau_ticket_return.text, username = username)
+````
+
 
 
 
