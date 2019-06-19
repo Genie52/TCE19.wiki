@@ -118,7 +118,7 @@ a) copy/paste #4, #5, #6 and check for results (don't forget the restarting and 
 
 b) now to finish copy/paste 7a and 7b and check for the result!
 
-c) thats it! - you have breathtaking embedded tableau web page!
+c) thats it! - you have a breathtaking embedded tableau web page!
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/minions%20happy.gif)
 
