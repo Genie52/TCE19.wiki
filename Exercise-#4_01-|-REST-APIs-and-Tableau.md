@@ -40,7 +40,25 @@ You should get something like this as result:
 
 That looks like a lot of information! Where did it all came from? Well, let's look at the file!
 
-Open [01-TSC-Finish.py](https://github.com/Genie52/TCE19/blob/master/04%20-%20REST%20APIs/01-TSC-Finish.py) in Atom and take a moment to go thru file, you will see numerous commented paragraphs with explanation what each one is doing. 
+Open [01-TSC-Finish.py](https://github.com/Genie52/TCE19/blob/master/04%20-%20REST%20APIs/01-TSC-Finish.py) in Atom and take a moment to go thru file, you will see numerous commented paragraphs with explanation what each one is doing. You will use that file as a source to copy the code to [01-TSC-Start.py](https://github.com/Genie52/TCE19/blob/master/04%20-%20REST%20APIs/01-TSC-Start.py) file. It would be a good time now also to open that file in Atom.
+
+The plan here is to add one by one those paragraphs of code so you can se exactly what each one is doing. Also its quite satisfying :). So, as you have now both files open ([01-TSC-Finish.py](https://github.com/Genie52/TCE19/blob/master/04%20-%20REST%20APIs/01-TSC-Finish.py) and [01-TSC-Start.py](https://github.com/Genie52/TCE19/blob/master/04%20-%20REST%20APIs/01-TSC-Start.py)) in Atom, start copy pasting paragraph by paragraph (they are numbered) from **01-TSC-Finish.py** to **01-TSC-Start.py** and as you copy one, just start the file in CMD to see result.
+
+How to copy
+
+https://github.com/Genie52/TCE19/blob/master/images-git/Screenshot%202019-06-19%20at%2011.18.38.png
+
+after you copy one paragraph - start the file:
+
+`python 01-TSC-Start.py`
+
+
+
+
+
+
+
+
 
 
 
