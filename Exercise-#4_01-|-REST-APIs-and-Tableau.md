@@ -30,7 +30,7 @@ Now that we are all setup and ready lets look at the files we have for this exer
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/Screenshot%202019-06-19%20at%2010.52.18.png)
 
-Open CMD, make sure Flask server is stopped (if you have it running from the previous exercise) go to folder **C:\LabsTCE19\04 - REST APIs\** and run:
+Open CMD, make sure Flask server is stopped (if you have it running from the previous exercise) go to folder C:\LabsTCE19\04 - REST APIs\ and run:
 
 `python 01-TSC-Finish.py` 
 
@@ -48,7 +48,7 @@ How to copy
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/Screenshot%202019-06-19%20at%2011.18.38.png)
 
-after you copy one paragraph - start the file in CMD (of course you should still be in the same folder - **C:\LabsTCE19\04 - REST APIs\**)
+after you copy one paragraph - start the file in CMD (of course you should still be in the same folder - C:\LabsTCE19\04 - REST APIs\)
 
 `python 01-TSC-Start.py`
 
