@@ -28,4 +28,8 @@ with server.auth.sign_in(tableau_auth):
 ````
 Now that we are all setup and ready lets look at the files we have for this exercise!
 
+![](https://github.com/Genie52/TCE19/blob/master/images-git/Screenshot%202019-06-19%20at%2010.52.18.png)
+
+ttt
+
  
