@@ -44,7 +44,7 @@ Open [01-TSC-Finish.py](https://github.com/Genie52/TCE19/blob/master/04%20-%20RE
 
 The plan here is to add one by one those paragraphs of code so you can se exactly what each one is doing. Also its quite satisfying :). So, as you have now both files open ([01-TSC-Finish.py](https://github.com/Genie52/TCE19/blob/master/04%20-%20REST%20APIs/01-TSC-Finish.py) and [01-TSC-Start.py](https://github.com/Genie52/TCE19/blob/master/04%20-%20REST%20APIs/01-TSC-Start.py)) in Atom, start copy pasting paragraph by paragraph (they are numbered) from **01-TSC-Finish.py** to **01-TSC-Start.py** and as you copy one, just start the file in CMD to see result.
 
-How to copy (just make sure code indentation is same as in finish file!)
+How to copy (just make sure code indentation is same as in finish file! Python is very sensitive on code positioning)
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/Screenshot%202019-06-19%20at%2011.18.38.png)
 
