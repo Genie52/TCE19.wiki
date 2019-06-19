@@ -10,4 +10,21 @@ Use the **Tableau Server Client (TSC)** library to increase your productivity as
 * Create users and groups.
 * Query projects, sites, and more.
 
-ttt
+What is the most basic way to start with REST API and TSC Library?
+
+````python
+# import TSC library in your python code so we can use it!
+import tableauserverclient as TSC
+
+# login to Tableau server and save the server information
+tableau_auth = TSC.TableauAuth('USERNAME', 'PASSWORD')
+server = TSC.Server('http://SERVER_URL')
+
+# now that we are logged in we can start querying server resources like datasources
+with server.auth.sign_in(tableau_auth):
+    all_datasources, pagination_item = server.datasources.get()
+    print("\nThere are {} datasources on site: ".format(pagination_item.total_available))
+    print([datasource.name for datasource in all_datasources])
+````
+
+hhh
