@@ -26,5 +26,6 @@ with server.auth.sign_in(tableau_auth):
     print("\nThere are {} datasources on site: ".format(pagination_item.total_available))
     print([datasource.name for datasource in all_datasources])
 ````
+Now that we are all setup and ready lets look at the files we have for this exercise!
 
-hhh
+ 
