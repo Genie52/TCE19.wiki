@@ -10,7 +10,7 @@ Use the **Tableau Server Client (TSC)** library to increase your productivity as
 * Create users and groups.
 * Query projects, sites, and more.
 
-What is the most basic way to start with REST API and TSC Library? Well example is below:
+What is the most basic way to start with REST API and TSC Library? Well, you are in luck 'coz example is below:
 
 ````python
 # import TSC library in your python code so we can use it!
