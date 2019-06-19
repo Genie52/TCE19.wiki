@@ -32,11 +32,15 @@ Now that we are all setup and ready lets look at the files we have for this exer
 
 Open CMD, make sure Flask server is stopped (if you have it running from the previous exercise) go to folder C:\LabsTCE19\04 - REST APIs\ and run:
 
-`python 01-TSC-Finish` 
+`python 01-TSC-Finish.py` 
 
 You should get something like this as result: 
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/Screenshot%202019-06-19%20at%2011.01.07.png)
+
+That looks like a lot of information! Where did it all came from? Well, let's look at the file!
+
+Open [01-TSC-Finish.py](https://github.com/Genie52/TCE19/blob/master/04%20-%20REST%20APIs/01-TSC-Finish.py) in Atom and take a moment to go thru file, you will see numerous commented paragraphs with explanation what each one is doing. 
 
 
 
