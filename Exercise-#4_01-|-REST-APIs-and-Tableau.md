@@ -30,6 +30,14 @@ Now that we are all setup and ready lets look at the files we have for this exer
 
 ![](https://github.com/Genie52/TCE19/blob/master/images-git/Screenshot%202019-06-19%20at%2010.52.18.png)
 
-ttt
+Open CMD, make sure Flask server is stopped (if you have it running from the previous exercise) go to folder C:\LabsTCE19\04 - REST APIs\ and run:
+
+`python 01-TSC-Finish` 
+
+You should get something like this as result: 
+
+![](https://github.com/Genie52/TCE19/blob/master/images-git/Screenshot%202019-06-19%20at%2011.01.07.png)
+
+
 
  
