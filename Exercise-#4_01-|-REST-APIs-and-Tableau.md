@@ -52,6 +52,8 @@ after you copy one paragraph - start the file:
 
 `python 01-TSC-Start.py`
 
+and with every additional paragraph of code you will see more and more information!
+
 
 
 
