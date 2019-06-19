@@ -54,6 +54,14 @@ after you copy one paragraph - start the file in CMD (of course you should still
 
 and with every additional paragraph of code you will see more and more information!
 
+So now finally a little bit of Challenge!
+
+I will show you what to do with the Portal Web Files - and you will do it alone!
+
+MUAAHAHAHAHAHHAAAAAAaaaaaaa......
+
+![](https://i.imgflip.com/15awhu.jpg)
+
 
 
 
