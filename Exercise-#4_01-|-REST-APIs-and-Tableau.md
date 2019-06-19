@@ -46,7 +46,7 @@ The plan here is to add one by one those paragraphs of code so you can se exactl
 
 How to copy
 
-https://github.com/Genie52/TCE19/blob/master/images-git/Screenshot%202019-06-19%20at%2011.18.38.png
+![](https://github.com/Genie52/TCE19/blob/master/images-git/Screenshot%202019-06-19%20at%2011.18.38.png)
 
 after you copy one paragraph - start the file:
 
